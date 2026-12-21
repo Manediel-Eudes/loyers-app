@@ -6,14 +6,6 @@ const biens = [
   { id: 5, adresse: "30 avenue Victor Hugo", loyer: 200 },
   { id: 6, adresse: "4 Boulevard Jean Jaures", loyer: 1000 },
 ];
-const bien = [
-  { id: 1, adresse: "12 rue des Lilas", loyer: 450 },
-  { id: 2, adresse: "5 avenue Victor Hugo", loyer: 380 },
-  { id: 3, adresse: "15 rue des Lilas", loyer: 700 },
-  { id: 4, adresse: "25 avenue Victor Hugo", loyer: 1500 },
-  { id: 5, adresse: "30 avenue Victor Hugo", loyer: 200 },
-  { id: 6, adresse: "4 Boulevard Jean Jaures", loyer: 1000 },
-];
 
 const locataires = [
   { id: 1, nom: "Jean", bienId: 1 },

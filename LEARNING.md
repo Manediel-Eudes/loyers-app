@@ -1,0 +1,1 @@
+- les paiements existe si elle sont relié à un locataire. actuellement , le code ne le prends pas en charge. A régler dans la semaine 4

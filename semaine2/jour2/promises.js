@@ -90,3 +90,5 @@ Promise.all([
   .finally(() => console.log("Parallèl : ", Date.now() - debutPar, "ms")); // affiche 513 ms
 
 // NB : le séquentiel attends chaque branche avant de passer à l'autre contrairement au promise.all qui les exécute tous en même temps
+
+export { attendre };
