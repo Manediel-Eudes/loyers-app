@@ -42,8 +42,8 @@ Ressources : javascript.info (Modules, Promises et async/await, Error handling, 
 - [x] J1 : modules (`import` / `export`)
 - [x] J2 : callbacks, Promises, `Promise.all`
 - [x] J3 : `async` / `await`, `try` / `catch` / `finally`. Reste : `bilanMensuel(mois)`, échec provoqué, piège de `map(async ...)`. Survol des classes (20 min : `class`, `constructor`, `extends`, sans exercice)
-- [ ] J4 : lire et écrire un fichier JSON avec `fs/promises`, `JSON.parse` / `JSON.stringify`, gestion des erreurs. `fetch` en survol (30 min)
-- [ ] J5 : dates en JavaScript (mois sur deux chiffres, `moisPrecedent`), méthodes de chaînes (`slice`, `split`, `padStart`, `includes`), closures ("Variable scope, closure", 30 min, avec un compteur et une fonction qui en fabrique d'autres), et livrable
+- [x] J4 : lire et écrire un fichier JSON avec `fs/promises`, `JSON.parse` / `JSON.stringify`, gestion des erreurs. `fetch` en survol (30 min)
+- [x] J5 : dates en JavaScript (mois sur deux chiffres, `moisPrecedent`), méthodes de chaînes (`slice`, `split`, `padStart`, `includes`), closures ("Variable scope, closure", 30 min, avec un compteur et une fonction qui en fabrique d'autres), et livrable
 
 **Livrable :** un script qui charge `loyers.usr.json` (fichier absent, JSON invalide, champ manquant : un message clair pour chaque cas), le modifie et le sauvegarde.
 

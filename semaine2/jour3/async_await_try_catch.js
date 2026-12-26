@@ -8,12 +8,6 @@ import * as bilan from "./../bilan.js";
 // Cas limites : retourne erreur si les donnes ne sont pas des tableaux
 // Tests : si donnees.biens est vide, retourne erreur, dans le cas contraire, retourne donnees.biens, si le temps n'est pas conforme, retourne une erreur
 
-const nomSingulier = {
-  biens: "bien",
-  locataires: "locataire",
-  paiements: "paiement",
-};
-
 async function chargerData(donnees, typeData) {
   await attendre(500);
   if (!Array.isArray(donnees))
@@ -48,11 +42,9 @@ function estUniquementChiffres(texte) {
   if (typeof texte !== "string" || texte.length === 0) return false; // séparé du every car every renvoie true sur un tableau vide
   return [...texte].every((caractere) => "0123456789".includes(caractere));
 }
-
-async function bilanMensuel(mois) {
-  // validation du mois
+// Function qui permet de valider un mois sous un format définit
+function estMoisValide(mois) {
   // un mois c'est une chaîne de caractère sous la forme "année-num du mois" avec num du mois compris entre 1 et 12
-
   if (typeof mois !== "string")
     throw new Error(
       `Le mois doit être sous la forme "année-mois(compris entre 1 et 12)" et année en quatre chiffre `,
@@ -76,6 +68,11 @@ async function bilanMensuel(mois) {
       `Le mois n'est pas dans le format adapté. Il doit être sous la forme "année-mois(compris entre 1 et 12)" et année en quatre chiffres`,
     );
   }
+}
+
+async function bilanMensuel(mois) {
+  // validation du mois
+  estMoisValide(mois);
 
   // chargement des données
   // les évenements étant indépendants, le parallèle est préféré au séquentiel
@@ -160,27 +157,4 @@ async function afficherBilan(mois) {
   }
 }
 
-await afficherBilan("2026-11");
-
-// exo 5
-console.log("exo 5");
-
-const resultat = data.locataires.map(async (locataire) => {
-  await attendre(200);
-  if (locataire.nom === "Paul")
-    throw new Error("Paul a été choisi pour le test");
-  return bilan.bilanLocataire(locataire, "2026-11", data.biens, data.paiements);
-});
-
-const vraiResultat = await Promise.allSettled(resultat);
-
-const listBilanReussi = vraiResultat
-  .filter((item) => item.status === "fulfilled")
-  .map((item) => item.value);
-const listBilanEchoue = vraiResultat
-  .filter((item) => item.status === "rejected")
-  .map((item) => item.reason.message);
-console.log("Echoué");
-console.log(listBilanEchoue);
-console.log("Réussi");
-console.log(listBilanReussi);
+export { afficherBilan };

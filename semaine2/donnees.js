@@ -18,13 +18,13 @@ const locataires = [
 ];
 
 const paiements = [
-  { id: 100, locataireId: 1, mois: "2026-11", montant: 700 },
-  { id: 101, locataireId: 2, mois: "2026-12", montant: 700 },
-  { id: 102, locataireId: 3, mois: "2026-09", montant: 200 },
-  { id: 103, locataireId: 4, mois: "2026-11", montant: 350 },
-  { id: 104, locataireId: 5, mois: "2026-11", montant: 400 },
-  { id: 105, locataireId: 6, mois: "2026-05", montant: 1000 },
-  { id: 106, locataireId: 4, mois: "2026-11", montant: 30 },
+  { id: "paiement_100", locataireId: 1, mois: "2026-11", montant: 700 },
+  { id: "paiement_101", locataireId: 2, mois: "2026-12", montant: 700 },
+  { id: "paiement_102", locataireId: 3, mois: "2026-09", montant: 200 },
+  { id: "paiement_103", locataireId: 4, mois: "2026-11", montant: 350 },
+  { id: "paiement_104", locataireId: 5, mois: "2026-11", montant: 400 },
+  { id: "paiement_105", locataireId: 6, mois: "2026-05", montant: 1000 },
+  { id: "paiement_106", locataireId: 4, mois: "2026-11", montant: 30 },
 ];
 
 export { locataires, biens, paiements };

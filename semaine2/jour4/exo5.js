@@ -132,10 +132,4 @@ async function afficherBilan(mois, chemin) {
   }
 }
 
-try {
-  const chemin = new URL("./loyers.json", import.meta.url);
-  await afficherBilan("2026-11", chemin);
-} catch (e) {
-  console.log(e.message);
-  console.log(e.cause?.message);
-}
+export { afficherBilan };
