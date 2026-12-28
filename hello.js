@@ -1,1 +1,1 @@
-console.log(typeof undefined);
+console.log(Number(""));

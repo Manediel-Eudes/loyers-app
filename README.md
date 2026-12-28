@@ -51,8 +51,8 @@ Ressources : javascript.info (Modules, Promises et async/await, Error handling, 
 
 Ressources : typescriptlang.org/docs/handbook (The Basics, Everyday Types, Narrowing, Object Types, Generics).
 
-- [ ] J1 : `tsx`, `tsconfig` strict, types de base, lire les erreurs du compilateur
-- [ ] J2 : `interface` et `type`, unions, propriétés optionnelles, `statuts.ts` typé
+- [x] J1 : `tsx`, `tsconfig` strict, types de base, lire les erreurs du compilateur
+- [x] J2 : `interface` et `type`, unions, propriétés optionnelles, `statuts.ts` typé
 - [ ] J3 : tableaux et objets typés, narrowing, `bilan.ts` typé (`Bien`, `Locataire`, `Paiement`), `Object.keys` / `values` / `entries`, chaînage optionnel `?.` (javascript.info : "Object.keys, values, entries" et "Optional chaining", à passer si déjà lus)
 - [ ] J4 : unions discriminées (`type: "Text" | "Button"`), génériques de base, `readonly`, `Partial`, `Pick`
 - [ ] J5 : livrable
