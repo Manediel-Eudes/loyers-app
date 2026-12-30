@@ -25,7 +25,7 @@ try {
   console.log(formaterMontant(450));
   console.log(formaterMontant("380"));
   // console.log(formaterMontant("abc"));
-  console.log(formaterMontant(Infinity));
+  console.log(formaterMontant(""));
 } catch (e) {
   if (e instanceof Error) console.log(e.message);
   else console.log("Erreur inconnue", e);

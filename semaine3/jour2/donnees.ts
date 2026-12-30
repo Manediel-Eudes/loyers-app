@@ -135,6 +135,6 @@ export const paiements: Paiement[] = [
 // un paiement avec locatireId au lieu de locataireId entraîne une ereur disant que l'objet littéral dois seulement spécifié les propriétes connu , et comme lacatireId n'existe pas comme propriété. il propose cependant un suggestion pour corriger l'erreur
 // ajouter un paiement avec locataireID:99 ne déclenche aucune erreur côté TypeScript car lui il verifie juste que l'objet et ses propriétes est sous le bon format er rien d'autre Ce qui pourrait régler le problème c'est de lui dire que en réalité un locataireId est un id d'un des locataire. Donc on peut écrire type LocataireId = Locataire["id"]; et le mettre dans paiement
 
-const locataireEnTrop = { id: 8, nom: "Test", bienId: 1, age: 30 };
-export const locataires2: Locataire[] = [locataireEnTrop];
+//const locataireEnTrop = { id: 8, nom: "Test", bienId: 1, age: 30 };
+//export const locataires2: Locataire[] = [locataireEnTrop];
 // age a été accepté car c'est un objet qui a été créé indépendemment de l'assignation de locataires2 qui est de type Locataire

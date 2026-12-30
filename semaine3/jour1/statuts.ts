@@ -1,4 +1,5 @@
-function statutPaiement(loyer: number, paye: number): string {
+import type { Statut } from "../jour2/types.js";
+function statutPaiement(loyer: number, paye: number): Statut {
   if (loyer === paye) {
     return "Payé";
   } else if (loyer > paye) {
@@ -11,8 +12,6 @@ function calculerReste(loyer: number, paye: number): number {
   if (paye >= loyer) return 0;
   return loyer - paye;
 }
-
-console.log(statutPaiement("450" as any, 450));
 
 // 1. un texte au lieu d'un nombre
 //calculerReste("450", 300);
@@ -65,8 +64,8 @@ const bien = { id: 1, loyer: 450 };
 // *souvent annoter le type de retour, pour dire ce que tu veux renvoyer, et être prévenu si le code s'en écarte
 // *rarement annoter une variable, seulement quand TypeScript ne peut pas deviner.
 
-const a: any = "texte";
-a.toFixed(2);
+//const a: any = "texte";
+//a.toFixed(2);
 // a.toFixed(2) : tsc accepte, mais lance tsx. Le programme plante (toFixed is not a function), parce qu'une chaîne n'a pas cette méthode. any a fait taire TypeScript, et l'erreur arrive à l'exécution.
 
 const u: unknown = "texte";
